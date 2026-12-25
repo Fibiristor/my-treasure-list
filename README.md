@@ -5,3 +5,4 @@
 - Papermorph https://github.com/DozenTwelve/Papermorph
 - DS-Bot https://github.com/Fei-Craft/DS-Bot
 - powercontext https://github.com/oceanbase/powercontext
+- awesome-ai-motion https://github.com/guanmo-ai/awesome-ai-motion
